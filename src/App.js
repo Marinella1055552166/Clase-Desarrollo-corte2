@@ -1,23 +1,11 @@
-import logo from './logo.svg';
-import './App.css';
+import Tablero from './Tablero';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className='min-h-screen bg-orange-50 flex flex-col items-center py-10'>
+      <h1 className='text-3xl font-bold text-orange-600 mb-2'>Crea tu pizza perfecta</h1>
+      <p className='text-gray-500 mb-8'>Arrastra ingredientes a la pizza</p>
+      <Tablero />
     </div>
   );
 }
